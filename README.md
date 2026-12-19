@@ -1,2 +1,2 @@
-# -Alarm-Clock
-Alarm cock with the help of java
+# Java-Alarm-Clock
+A simple Alarm Clock application developed using Java.
